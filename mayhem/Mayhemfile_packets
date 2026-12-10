@@ -1,0 +1,9 @@
+project: savantenvs/byedpi
+target: packets
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/packets/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_packets
+    libfuzzer: true
+    timeout: 5

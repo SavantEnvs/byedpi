@@ -1,0 +1,8 @@
+# BuildKit override of upstream's root .dockerignore (which drops .git): the commit image needs the
+# full repo including .git history. Only local build outputs are left out.
+.vscode
+*.o
+/ciadpi
+/ciadpi.exe
+/fuzz_*
+mayhem/build/
